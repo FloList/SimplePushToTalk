@@ -4,6 +4,8 @@
 
 It is meant to be easy to inspect, easy to run, and easy to modify: one installer script, one generated runtime helper, and local transcription through `whisper.cpp`.
 
+The main goal is to provide an easy, unified dictation workflow across coding agent CLIs such as Claude Code, Codex CLI, and Gemini CLI, so speaking into whichever tool you are using feels consistent.
+
 The project is centered around [`setup-ptt.sh`](./setup-ptt.sh), a one-shot installer that:
 
 - checks or installs required dependencies
